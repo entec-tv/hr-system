@@ -1,0 +1,12 @@
+version: v1
+runConfig:
+  runCommand: node dist/server/index.mjs
+metadata:
+  framework: nitro
+  frameworkVersion: 3.0.260429-beta
+  adapterPackageName: nitro
+  adapterVersion: 3.0.260429-beta
+outputFiles:
+  serverApp:
+    include:
+      - dist
